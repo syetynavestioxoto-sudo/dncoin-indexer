@@ -1,5 +1,5 @@
-# Simply Kaspa Indexer
-A high performance Kaspa PostgreSQL indexer implemented in Rust.  
+# DNCoin Indexer
+A high performance PostgreSQL indexer for DNCoin (DNC), implemented in Rust. Forked from simply-kaspa-indexer.  
 
 ## Binary releases
 Binary releases are built for linux/amd64 and linux/arm64.
@@ -47,7 +47,7 @@ By disabling optional tables you can bring the requirements down if running on l
 ### Historical data
 The indexer will begin collecting data from the last pruning point when it's started.  
 If you have an archival node, you can specify the start-block using the --ignore_checkpoint argument and specify an older start block.  
-Please make contact with us on the [Kaspa Discord](https://kaspa.org) if you need a pg_dump-file of historical records.
+Please make contact with us on the [DNCoin community](https://github.com/syetynavestioxoto-sudo/dncoin) if you need a pg_dump-file of historical records.
 
 ### Pruning
 Pruning can be activated by supplying --prune-db, optionally a cron expression can be supplied, e.g. --prune-db=\"30 6 * * *\" (06:30Z every day).  
@@ -58,7 +58,7 @@ MIT, which means this software can be freely modified to any specific need and r
 Please be so kind as to contribute back features you think could be beneficial to the general community.
 
 ### Contribute to development
-kaspa:qrjtsnnpjyvlmkffdqyayrny3qyen9yjkpuw7xvhsz36n69wmrfdyf3nwv67t
+dnc:<your-address>
 
 # Getting started
 
@@ -323,5 +323,5 @@ Options:
 
       --ignore-self-sends <ADDRESSES>
           Ignore self-send transactions within an address group. Specify once per group with comma-separated addresses.
-          Example: --ignore-self-sends=kaspa:abc,kaspa:def --ignore-self-sends=kaspa:xyz,kaspa:uvw
+          Example: --ignore-self-sends=dnc:abc,dnc:def --ignore-self-sends=dnc:xyz,dnc:uvw
 ```

@@ -149,7 +149,7 @@ pub struct CliArgs {
         value_name = "ADDRESSES",
         action = clap::ArgAction::Append,
         help = "Ignore self-send transactions within an address group. Specify once per group with comma-separated addresses.\n\
-        Example: --ignore-self-sends=kaspa:abc,kaspa:def --ignore-self-sends=kaspa:xyz,kaspa:uvw"
+        Example: --ignore-self-sends=dnc:abc,dnc:def --ignore-self-sends=dnc:xyz,dnc:uvw"
     )]
     pub ignore_self_sends: Option<Vec<String>>,
 }
